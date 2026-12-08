@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matascope · indie app studio</title>
+<meta name="description" content="Matascope is a one-person app studio by Murat. Golf tools and word apps, looked at closely.">
+<meta property="og:title" content="Matascope · indie app studio">
+<meta property="og:description" content="Golf tools and word apps, looked at closely. Look closer. Play deeper.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://matascope.github.io/">
+<meta name="theme-color" content="#121417">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%201000%22%3E%3Crect%20width%3D%221000%22%20height%3D%221000%22%20rx%3D%22220%22%20fill%3D%22%23121417%22/%3E%3Cg%20transform%3D%22translate%2860%2060%29%20scale%28.88%29%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23F4F5F7%22%20stroke-width%3D%2280%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M220%2C390%20V290%20Q220%2C220%20290%2C220%20H390%22/%3E%3Cpath%20d%3D%22M780%2C390%20V290%20Q780%2C220%20710%2C220%20H610%22/%3E%3Cpath%20d%3D%22M220%2C610%20V710%20Q220%2C780%20290%2C780%20H390%22/%3E%3Cpath%20d%3D%22M780%2C610%20V710%20Q780%2C780%20710%2C780%20H610%22/%3E%3C/g%3E%3Ccircle%20cx%3D%22500%22%20cy%3D%22500%22%20r%3D%2278%22%20fill%3D%22%2300D1FF%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121417; --surface:#1A1D21; --line:#2A2E34;
+    --text:#F4F5F7; --muted:#9AA0A8; --accent:#00D1FF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--text); background:var(--bg); line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 20px 40px}
+
+  /* header */
+  header{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin-bottom:48px}
+  .mark{width:104px;height:104px;margin:-14px 0}
+  .wordmark{font-family:"Space Grotesk",sans-serif;font-size:40px;letter-spacing:-0.02em;line-height:1}
+  .wordmark b{font-weight:700}
+  .wordmark i{font-style:normal;color:var(--accent);font-weight:300;margin:0 2px}
+  .wordmark span{font-weight:300}
+  .tag{color:var(--muted);font-size:15px}
+  .slogan{font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:18px}
+  .slogan em{font-style:normal;color:var(--accent)}
+
+  /* apps */
+  h2{font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:13px;letter-spacing:.14em;
+     text-transform:uppercase;color:var(--muted);margin:0 0 14px 2px}
+  .apps{display:grid;gap:14px;margin-bottom:48px}
+  @media(min-width:640px){.apps{grid-template-columns:1fr 1fr}}
+  .app{
+    display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:16px;
+    background:var(--surface);border:1px solid var(--line);text-decoration:none;
+    transition:border-color .15s, transform .15s;
+  }
+  .app:hover,.app:focus-visible{border-color:var(--accent);transform:translateY(-2px);outline:none}
+  .app-top{display:flex;align-items:center;gap:12px}
+  .icon{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-size:22px;
+        background:#22262B;border:1px solid var(--line);flex:none}
+  .name{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;line-height:1.2}
+  .kind{font-size:12px;color:var(--muted)}
+  .desc{font-size:14.5px;color:#C9CDD3}
+  .cta{margin-top:auto;font-size:14px;font-weight:500;color:var(--accent)}
+  .cta::after{content:" →"}
+
+  /* about + contact */
+  .about{font-size:15.5px;color:#C9CDD3;margin-bottom:40px;padding:0 2px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:40px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;
+       border:1px solid var(--line);text-decoration:none;font-size:14.5px;font-weight:500;transition:border-color .15s}
+  .btn:hover,.btn:focus-visible{border-color:var(--accent);outline:none}
+  .btn svg{width:16px;height:16px;fill:currentColor}
+  footer{text-align:center;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <!-- Matascope mark (A · Kadraj), from logo/final/matascope_isaret.svg -->
+    <svg class="mark" viewBox="0 0 1000 1000" role="img" aria-label="Matascope"><g fill="none" stroke="#F4F5F7" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"><path d="M220,390 V290 Q220,220 290,220 H390"/><path d="M780,390 V290 Q780,220 710,220 H610"/><path d="M220,610 V710 Q220,780 290,780 H390"/><path d="M780,610 V710 Q780,780 710,780 H610"/></g><circle cx="500" cy="500" r="78" fill="#00D1FF"/></svg>
+    <h1 class="wordmark" aria-label="Matascope"><b>mata</b><i>/</i><span>scope</span></h1>
+    <p class="tag">One-person app studio by Murat</p>
+    <p class="slogan">Look closer. <em>Play deeper.</em></p>
+  </header>
+
+  <main>
+    <h2>Apps</h2>
+    <div class="apps">
+
+      <a class="app" href="https://play.google.com/store/apps/details?id=com.mratabey.puttit" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="icon" aria-hidden="true">⛳</div>
+          <div><div class="name">Putt IT!</div><div class="kind">Golf game</div></div>
+        </div>
+        <p class="desc">Putt on greens built from real-world data. Daily and weekly contests, global leaderboard.</p>
+        <span class="cta">Get it on Google Play</span>
+      </a>
+
+      <a class="app" href="https://play.google.com/store/apps/details?id=com.mratabey.golfgreenreader" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="icon" aria-hidden="true">🔭</div>
+          <div><div class="name">Golf Green Reader</div><div class="kind">Golf tool · Netherlands</div></div>
+        </div>
+        <p class="desc">Slope and elevation maps of real greens in the Netherlands, with aim and pace tips tuned to your stroke.</p>
+        <span class="cta">Get it on Google Play</span>
+      </a>
+
+      <a class="app" href="https://play.google.com/store/apps/details?id=com.mratabey.tulpje" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="icon" aria-hidden="true">🌷</div>
+          <div><div class="name">Tulpje</div><div class="kind">Learn Dutch · for Turkish speakers</div></div>
+        </div>
+        <p class="desc">About 2,000 essential Dutch words (A0 to A2) with flashcards, reviews and verb forms. No ads.</p>
+        <span class="cta">Get it on Google Play</span>
+      </a>
+
+      <a class="app" href="https://play.google.com/store/apps/details?id=com.muratabey.harflutfen" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="icon" aria-hidden="true">🔤</div>
+          <div><div class="name">Harf Lütfen</div><div class="kind">Word game · in Turkish</div></div>
+        </div>
+        <p class="desc">A TV-style Turkish word quiz. 14 questions per set, find the word from the letters before time runs out.</p>
+        <span class="cta">Get it on Google Play</span>
+      </a>
+
+    </div>
+
+    <p class="about">
+      I make small, focused apps: a golf game, a green-reading tool, and two word apps.
+      Each one starts with a small thing looked at closely. I share dev logs, updates and launches on X and Instagram.
+    </p>
+
+    <div class="links">
+      <a class="btn" href="https://x.com/matascope" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg>
+        @matascope
+      </a>
+      <a class="btn" href="https://www.instagram.com/matascope/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.3a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
+        @matascope
+      </a>
+      <a class="btn" href="mailto:matascope@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg>
+        matascope@gmail.com
+      </a>
+      <a class="btn" href="https://play.google.com/store/apps/developer?id=Murat+Atabey" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6 13.6 12 4 21.4c-.3-.2-.5-.6-.5-1V3.6c0-.4.2-.8.5-1Zm10.7 10.5 2.4 2.4-10.9 6.2 8.5-8.6Zm3.7-3.2 2.6 1.5c.7.4.7 1.4 0 1.8l-2.6 1.5-2.7-2.7 2.7-2.1ZM6.2 2.3l10.9 6.2-2.4 2.4-8.5-8.6Z"/></svg>
+        All apps on Google Play
+      </a>
+    </div>
+  </main>
+
+  <footer>© 2026 Matascope · Made by Murat</footer>
+</div>
+</body>
+</html>
